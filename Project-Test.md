@@ -8,5 +8,5 @@ Test 1 | Test 2
 ------ | ------
 Item 1 | Item 2
 
-- [] Complete Item 1
+- [x] Complete Item 1
 - [] Complete Item 2
